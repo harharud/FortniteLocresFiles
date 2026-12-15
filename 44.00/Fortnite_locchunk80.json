@@ -1,0 +1,15 @@
+{
+  "": {
+    "576CC6BF4D0D6684BE5E83814D3F8069": "Close",
+    "8E18912B42A6B3F09786E78AF38CA9D1": "LABEL",
+    "2F2E94EC4BA017E86F23F8B0032CE67D": "PlayPose",
+    "17FDB2FE478E47648889BB84E876FAB8": "Social",
+    "C79D943547AA41AA150027882412A4C7": "Social+",
+    "310EE1DC4DC8CEA11329EFA497E678A7": "X"
+  },
+  "ST_SocialPosePickerInput": {
+    "IA_PlayPose_HUD_Propmt": "Poses (Hold)",
+    "IA_PlayPose": "Select Pose",
+    "SocialPosePicker_InputSettingsCategory": "Social Pose Picker"
+  }
+}
